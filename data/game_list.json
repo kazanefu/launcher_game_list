@@ -70,6 +70,22 @@
         "bullet hell",
         "kazane"
       ]
+    },
+    {
+      "id": "siltborne",
+      "name": "siltborne",
+      "repo": "https://github.com/kazanefu/siltborne",
+      "description": "ターミナル用の物質シミュレーション・アクションローグライト",
+      "tags": [
+        "roguelike",
+        "action",
+        "CLI",
+        "Terminal",
+        "Clione",
+        "clione",
+        "PixelPhysics",
+        "kazane"
+      ]
     }
   ]
 }
