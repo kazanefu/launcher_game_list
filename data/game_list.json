@@ -75,7 +75,23 @@
       "id": "siltborne",
       "name": "siltborne",
       "repo": "https://github.com/kazanefu/siltborne",
-      "description": "ターミナル用の物質シミュレーション・アクションローグライト",
+      "description": "ターミナル用の物質シミュレーション・アクションローグライク",
+      "tags": [
+        "roguelike",
+        "action",
+        "CLI",
+        "Terminal",
+        "Clione",
+        "clione",
+        "PixelPhysics",
+        "kazane"
+      ]
+    },
+    {
+      "id": "compressed_memories",
+      "name": "Compressed Memories",
+      "repo": "https://github.com/kazanefu/compressed_memories",
+      "description": "ターミナル用の物質シミュレーション・アクションローグライク",
       "tags": [
         "roguelike",
         "action",
